@@ -13,7 +13,7 @@ spring:
     import: optional:configserver:http://localhost:8888/
   cloud:
     config:
-      profile: br
+      profile: it
 #greeting-service:
 #  greeting: "Olá"
 #  default-value: "Mundo"

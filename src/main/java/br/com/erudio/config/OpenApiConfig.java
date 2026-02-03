@@ -12,7 +12,7 @@ public class OpenApiConfig {
     public OpenAPI customOpenAPI() {
         return new OpenAPI()
                 .info(new Info()
-                        .title("MS PDF Central API")
+                        .title("Greeting Service")
                         .version("1.0.0")
                         .description("")
                         .termsOfService("http://swagger.io/terms/")
