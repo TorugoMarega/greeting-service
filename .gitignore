@@ -1,0 +1,106 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual machine crash logs
+hs_err_pid*
+replay_pid
+
+# Maven
+/target/
+dependency-reduced-pom.xml
+/release.properties
+/pom.xml.tag
+/pom.xml.releaseBackup
+/pom.xml.versionsBackup
+
+# Gradle
+.gradle/
+/build/
+!gradle-wrapper.jar
+
+# IntelliJ IDEA
+/.idea/
+*.iml
+*.iws
+/out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+
+# VS Code
+.vscode/
+
+# Generated sources
+/generated-sources/
+/generated-test-sources/
+/target/generated-sources/
+/target/generated-test-sources/
+
+# Temporary files
+*~
+*.tmp
+*.temp
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Security / keys
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+
+# Docker overrides (local)
+docker-compose.override.yml
+
+# Build system files
+/.mvn/wrapper/maven-wrapper.jar
+
+# Others
+*.log
+*.cache
+
+# Keep node modules out if front-end code is present
+node_modules/
+
+# Ignore IDE-specific local history
+.idea/**/workspace.xml
+
+# Ignore Gradle cache (optional)
+.gradle/
+
+# End of file
+/.idea/
